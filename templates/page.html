@@ -1,0 +1,124 @@
+<!-- wp:html -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    primary: '#0f172a', // Slate 900
+                    secondary: '#3b82f6', // Blue 500
+                    accent: '#2563eb', // Blue 600
+                }
+            }
+        }
+    }
+</script>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8fafc;
+        color: #1e293b;
+    }
+    /* Style the standard WP editor content so it looks clean automatically */
+    .custom-page-content h2 { font-size: 1.5rem; font-weight: bold; color: #0f172a; margin-top: 2rem; margin-bottom: 1rem; }
+    .custom-page-content h3 { font-size: 1.25rem; font-weight: bold; color: #0f172a; margin-top: 1.5rem; margin-bottom: 0.75rem; }
+    .custom-page-content p { margin-bottom: 1.5rem; line-height: 1.75; color: #475569; }
+    .custom-page-content ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 1.5rem; color: #475569; }
+    .custom-page-content li { margin-bottom: 0.5rem; }
+    .custom-page-content a { color: #3b82f6; text-decoration: underline; }
+</style>
+
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+            <div class="flex-shrink-0 flex items-center">
+                <a href="https://elrickaccounting.com/" class="font-bold text-lg md:text-xl lg:text-2xl text-primary tracking-tight" style="text-decoration:none;">Elrick<span class="text-secondary"> Bookkeeping & Accounting Services</span></a>
+            </div>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="https://elrickaccounting.com/#services" class="text-slate-600 hover:text-primary font-medium transition-colors" style="text-decoration:none;">Services</a>
+                <a href="https://elrickaccounting.com/#about" class="text-slate-600 hover:text-primary font-medium transition-colors" style="text-decoration:none;">Meet Marisa</a>
+                <a href="https://calendly.com/elrickbookkeeping" target="_blank" class="bg-primary text-white px-6 py-2.5 rounded-lg font-medium hover:bg-slate-800 transition-all shadow-md hover:shadow-lg" style="text-decoration:none;">Get Started</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Mobile Menu Panel -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+        <div class="px-2 pt-2 pb-4 space-y-1 sm:px-3">
+            <a href="https://elrickaccounting.com/#services" class="block px-3 py-2 text-base font-medium text-slate-600 hover:text-primary hover:bg-slate-50 rounded-md" style="text-decoration:none;">Services</a>
+            <a href="https://elrickaccounting.com/#about" class="block px-3 py-2 text-base font-medium text-slate-600 hover:text-primary hover:bg-slate-50 rounded-md" style="text-decoration:none;">Meet Marisa</a>
+            <a href="https://calendly.com/elrickbookkeeping" target="_blank" class="block px-3 py-2 mt-4 text-base font-medium text-center bg-primary text-white rounded-md" style="text-decoration:none;">Get Started</a>
+        </div>
+    </div>
+</nav>
+<div style="padding-top: 8rem;"></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"tagName":"main","className":"pb-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8","layout":{"type":"constrained"}} -->
+<main class="wp-block-group pb-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- wp:group {"className":"bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden">
+        
+        <!-- wp:group {"className":"bg-primary px-8 py-10 md:px-12 md:py-12 text-center","layout":{"type":"constrained"}} -->
+        <div class="wp-block-group bg-primary px-8 py-10 md:px-12 md:py-12 text-center">
+            <!-- wp:post-title {"level":1,"textAlign":"center","style":{"typography":{"fontStyle":"normal","fontWeight":"800"}},"className":"text-3xl md:text-4xl text-white mb-0"} /-->
+        </div>
+        <!-- /wp:group -->
+
+        <!-- wp:group {"className":"p-8 md:p-12 custom-page-content text-slate-600","layout":{"type":"constrained"}} -->
+        <div class="wp-block-group p-8 md:p-12 custom-page-content text-slate-600">
+            <!-- wp:post-content {"layout":{"inherit":true}} /-->
+        </div>
+        <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<!-- Footer -->
+<footer class="bg-primary text-slate-400 py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+            <a href="https://elrickaccounting.com/" class="font-bold text-lg md:text-xl lg:text-2xl text-white tracking-tight" style="text-decoration:none;">Elrick<span class="text-secondary"> Bookkeeping & Accounting Services</span></a>
+            <p class="mt-2 text-sm">Professional Bookkeeping & Accounting Services.</p>
+        </div>
+        <div class="flex space-x-6 text-sm">
+            <a href="https://elrickaccounting.com/privacy-policy" class="hover:text-white transition-colors" style="text-decoration:none;">Privacy Policy</a>
+            <a href="https://elrickaccounting.com/terms-and-conditions" class="hover:text-white transition-colors" style="text-decoration:none;">Terms & Conditions</a>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 text-sm text-center md:text-left">
+        &copy; <span id="year"></span> Elrick Bookkeeping & Accounting Services. All rights reserved.
+    </div>
+</footer>
+
+<!-- Simple Script for Mobile Menu -->
+<script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+
+    if(btn && menu) {
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    }
+</script>
+<!-- /wp:html -->

@@ -1,0 +1,85 @@
+{
+	"settings": {
+		"color": {
+			"duotone": [
+				{
+					"colors": [
+						"#007299",
+						"#f1fcfd"
+					],
+					"name": "Default",
+					"slug": "default"
+				},
+				{
+					"colors": [
+						"#290637",
+						"#feeeeb"
+					],
+					"name": "Coalmine",
+					"slug": "coalmine"
+				},
+				{
+					"colors": [
+						"#6B5C2E",
+						"#F5F5EF"
+					],
+					"name": "Yuzukosho",
+					"slug": "yuzukosho"
+				}
+			],
+			"palette": [
+				{
+					"color": "#f1fcfd",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#80deff",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#011e28",
+					"name": "Primary",
+					"slug": "primary"
+				},
+				{
+					"color": "#007299",
+					"name": "Secondary",
+					"slug": "secondary"
+				},
+				{
+					"color": "#00739980",
+					"name": "Tertiary",
+					"slug": "tertiary"
+				},
+				{
+					"color": "#00739933",
+					"name": "Quaternary",
+					"slug": "quaternary"
+				},
+				{
+					"color": "#ffffff00",
+					"name": "Transparent",
+					"slug": "transparent"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--sofia-sans-semi-condensed)"
+				}
+			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--hezaedrus)",
+			"fontStyle": "normal",
+			"fontWeight": "400"
+		}
+	},
+	"version": 3,
+	"title": "Hellenic"
+}
